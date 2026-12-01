@@ -1,14 +1,13 @@
 module Memoria_Instrucciones(
-	input  [31:0]Leer_Direccion,
+	input  [31:0]PC,
 	output [31:0]Instruccion31_0
 );
 
-reg[31:0] ROM [0:15];
-
-assign Instruccion31_0=ROM[Leer_Direccion[5:2]];
-
-initial begin
-	$readmemb("Memoria_Instrucciones.mem", ROM);
-end
+	reg[31:0] ROM [0:15];
+	
+	assign Instruccion31_0=ROM[PC/4];
+	initial begin
+		$readmemb("Memoria_Instrucciones.mem", ROM);
+	end
 
 endmodule

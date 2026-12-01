@@ -17,7 +17,7 @@ module Banco_Registros(
 		$readmemb("Banco_Registros.mem", Registros);
 	end
 	always @(posedge CLK) begin
-        	if (Reg_Write && (Escribir_Registro != 5'd0) && (Escribir_Registro != 5'd1)) begin
+        	if (Reg_Write && (Escribir_Registro != 5'd0)) begin
         	    Registros[Escribir_Registro] <= Escribir_Dato;
         	end
     	end

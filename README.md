@@ -21,3 +21,5 @@ Simulacion y visualizacion de ondas(Windows modelsim):
 2.- Compilar.
 3.- Simular.
 _Mucho mas facil, mucho mas pesado_
+
+VIDEO PRESENTACION: https://drive.google.com/file/d/1mmZ05jj5FwGWR9gGDGINsXUS4O0TMIkB/view?usp=drive_link

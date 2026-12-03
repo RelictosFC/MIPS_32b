@@ -3,6 +3,6 @@ module Corrimiento_Izq1(
 	output [27:0]Corrido1
 	);
 
-	assign Corrido = {Instruccion25_0, 2'b00};
+	assign Corrido1 = {Instruccion25_0, 2'b00};
 
 endmodule

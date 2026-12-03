@@ -1,15 +1,15 @@
 module Mux5(
-    input  [27:0] Numero_Corrido, 
-    input  [31:0] Numero_Suma1,      
-    input  [31:0] Entrada_Mux4,   
-    input         ControlJump,       
+    input  [27:0] Corrido1, 
+    input  [31:0] Suma1,      
+    input  [31:0] SalidaMux4,   
+    input         Salto,       
     output [31:0] SalidaMux5      
 );
 
-    wire [31:0] Jump_Address;
+    wire [31:0] Direccion_Salto;
 
-    assign Jump_Address = {Numero_Suma1[31:28], Numero_Corrido};
+    assign Direccion_Salto = {Suma1[31:28], Corrido1};
 
-    assign SalidaMux5 = ControlJump ? Jump_Address : Entrada_Mux4;
+    assign SalidaMux5 = Salto ? Direccion_Salto : SalidaMux4;
 
 endmodule

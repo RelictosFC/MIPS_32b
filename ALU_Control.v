@@ -1,11 +1,11 @@
 module ALU_Control(
-	input      [2:0]Control,
+	input      [2:0]ALU_Op,
 	input 	   [5:0]Instruccion5_0,
 	output reg [2:0]Operacion_ALU
 	);
 	
 	always@(*) begin
-		case(Control)
+		case(ALU_Op)
 			3'b010:	begin
 				case(Instruccion5_0)
 					6'b100000: Operacion_ALU = 3'b010;//suma
